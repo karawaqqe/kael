@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050302">
+    <meta name="description" content="Каэль. Драконье Дыхание.">
+    <title>Каэль — Драконье Дыхание</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="embers" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i>
+    </div>
+
+    <main class="reader">
+        <section class="book-stage" aria-label="Интерактивная книга">
+            <div class="book-shadow" aria-hidden="true"></div>
+
+            <div class="book" id="book" data-step="0">
+                <article class="sheet cover-sheet" data-index="0" aria-label="Обложка">
+                    <div class="sheet__face sheet__face--front">
+                        <img src="./img/kael visual.jpg" alt="Обложка книги «Каэль. Драконье Дыхание»" draggable="false">
+                    </div>
+                    <div class="sheet__face sheet__face--back page-back" aria-hidden="true">
+                        <span class="page-back__frame"></span>
+                        <span class="page-back__sigil">✦</span>
+                        <span class="page-back__runes">VERITAS · IGNIS · FIDES</span>
+                    </div>
+                </article>
+
+                <article class="sheet page-sheet" data-index="1" aria-label="Страница первая">
+                    <div class="sheet__face sheet__face--front">
+                        <img src="./img/kael1.jpg" alt="Первая страница летописи Каэля" draggable="false">
+                    </div>
+                    <div class="sheet__face sheet__face--back page-back" aria-hidden="true">
+                        <span class="page-back__frame"></span>
+                        <span class="page-back__sigil">I</span>
+                        <span class="page-back__runes">ОРДЕН СВЯТОГО ПЛАМЕНИ</span>
+                    </div>
+                </article>
+
+                <article class="sheet page-sheet" data-index="2" aria-label="Страница вторая">
+                    <div class="sheet__face sheet__face--front">
+                        <img src="./img/kael2.jpg" alt="Вторая страница летописи Каэля" draggable="false" loading="lazy" decoding="async">
+                    </div>
+                    <div class="sheet__face sheet__face--back page-back" aria-hidden="true">
+                        <span class="page-back__frame"></span>
+                        <span class="page-back__sigil">II</span>
+                        <span class="page-back__runes">ДРАКОНЬЕ ДЫХАНИЕ</span>
+                    </div>
+                </article>
+
+                <article class="sheet page-sheet final-page" data-index="3" aria-label="Страница третья">
+                    <div class="sheet__face sheet__face--front">
+                        <img src="./img/kael3.jpg" alt="Третья страница летописи Каэля" draggable="false" loading="lazy" decoding="async">
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <button class="lens-shelf" id="lensButton" type="button" aria-label="Взять линзу" aria-pressed="false">
+            <span class="lens-shelf__text">Взять линзу</span>
+        </button>
+
+        <div class="magnifier" id="magnifier" aria-hidden="true"></div>
+    </main>
+
+    <audio id="pageSound" src="./sounds/page.mp3" preload="auto"></audio>
+    <script src="./script.js"></script>
+</body>
+</html>
